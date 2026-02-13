@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Buy Now</title>
+<link rel="stylesheet" href="buy.css">
+</head>
+<body>
+
+<h2 class="title"> Place Your Order</h2>
+
+<div class="buy-container">
+
+  <div class="product-image">
+    <img id="product-img" src="" alt="Product">
+  </div>
+
+  <div class="product-details">
+    <h2 id="product-name"></h2>
+    <p id="product-desc"></p>
+    <p>Price: ₹<span id="product-price"></span></p>
+
+    <div class="qty-box">
+      <button id="decrease">-</button>
+      <span id="product-qty">1</span>
+      <button id="increase">+</button>
+    </div>
+
+    <h3>Total: ₹<span id="product-total"></span></h3>
+    <h3 id="payment-info"></h3>
+
+    <!-- Buyer Details Form -->
+    <h3>Buyer Details</h3>
+    <form id="buyer-form">
+      <input type="text" id="buyer-name" placeholder="Full Name" required>
+      <input type="text" id="buyer-phone" placeholder="Phone Number" required>
+      <textarea id="buyer-address" placeholder="Delivery Address" required></textarea>
+      <input type="email" id="buyer-email" placeholder="Email (optional)">
+      
+      <h4>Payment Method</h4>
+      <label><input type="radio" name="payment" value="Cash on Delivery" checked> Cash on Delivery</label>
+      <label><input type="radio" name="payment" value="Online Payment"> Online Payment</label>
+
+      <button type="submit" class="buy-btn">Place Order</button>
+      <button type="button" class="remove-btn" id="remove-item">Remove from this page</button>
+    </form>
+  </div>
+
+</div>
+
+<script src="buy.js"></script>
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WOSTEL | Indian Furniture</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/logo8.jpg">
+    <script src="cart.js"></script>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    Free Delivery on Orders Above ₹5,000 🇮🇳
+</div>
+
+
+
+<!-- HEADER -->
+<header>
+    <div class="logo">WOSTEL</div>
+
+    <input type="text" id="search" placeholder="Search furniture..." onkeyup="searchProduct()">
+
+    <div class="icons">
+        <a href="login.html" class="header-link">Login</a>
+        
+        <a href="cart.html" class="header-link">🛒 Cart</a>
+    </div>
+</header>
+
+
+<!-- NAVIGATION -->
+
+
+<nav>
+    <a href="#" onclick="filterCategory('bed')">Beds</a>
+    <a href="#" onclick="filterCategory('chair')">Chairs</a>
+    <a href="#" onclick="filterCategory('table')">Tables</a>
+    <a href="#" onclick="filterCategory('sofa')">Sofas</a>
+    <a href="#" onclick="filterCategory('wardrobe')">Wardrobes</a>
+    <a href="#" onclick="showAll()">All</a>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Furniture Made for Indian Living</h1>
+        <p>Affordable • Durable • Stylish</p>
+        <button>Shop Now</button>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+    <div class="category">Beds</div>
+    <div class="category">Study Tables</div>
+    <div class="category">Office Chairs</div>
+    <div class="category">Sofas</div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+    <div class="product">
+        <img src="image/chair.webp">
+        <h3>Wooden Chair</h3>
+        <p class="price">₹1,999</p><br>
+        
+
+<div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.3 | 128 reviews)</span>
+    </div>
+
+    <p class="price">
+      
+      <span class="old">₹2,499</span>
+      <span class="off">20% OFF</span>
+    </p><br>
+
+  <a href="pro.html?id=101">View Details</a>
+    </div>
+
+
+
+
+    <div class="product">
+        <img src="image/sofa1.webp">
+        <h3>Comfort Sofa</h3>
+        <p class="price">₹3,499</p><br>
+<div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.3 | 128 reviews)</span>
+    </div>
+
+    <p class="price">
+      
+      <span class="old">₹4,499</span>
+      <span class="off">20% OFF</span>
+    </p><br>
+        <br>
+         <a href="pro.html?id=102">View Details</a>
+    </div>
+
+
+
+
+    <div class="product">
+        <img src="image/table1.jpg">
+        <h3>Comfort Table</h3>
+        <p class="price">₹7,999</p><br>
+<div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.3 | 128 reviews)</span>
+    </div>
+
+    <p class="price">
+      
+      <span class="old">₹8,999</span>
+      <span class="off">20% OFF</span>
+    </p><br>
+        <br>
+         <a href="pro.html?id=103">View Details</a>
+    </div> 
+
+
+
+
+    <div class="product">
+        <img src="image/wsofa1.webp">
+        <h3>Wooden Sofa</h3>
+        <p class="price">₹9,499</p><br>
+<div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      
+      <span class="old">₹11,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+        <a href="pro.html?id=104">View Details</a>
+    </div>
+
+
+
+
+   <div class="product">
+        <img src="image/b1.jpg">
+        <h3>Beds</h3>
+        <p class="price">₹15,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      
+      <span class="old">₹16,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=105">View Details</a>
+    </div> 
+
+
+
+
+
+<div class="product">
+        <img src="image/s3.webp">
+        <h3> Sofa</h3>
+        <p class="price">₹8,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.3| 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      
+      <span class="old">₹9,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=106">View Details</a>
+    </div>
+
+
+
+
+
+<div class="product">
+        <img src="image/sd1.webp">
+        <h3>study Table</h3>
+        <p class="price">₹9,999</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹11,999</span>
+      <span class="off">30% OFF</span>
+    </p><br><br>
+        <a href="pro.html?id=107">View Details</a>
+    </div>
+
+
+
+
+
+<div class="product">
+        <img src="image/s4.jpg">
+        <h3>Wooden Sofa</h3>
+        <p class="price">₹10,999</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹11,999</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=108">View Details</a>
+         
+    </div>
+
+
+
+
+
+
+<div class="product">
+        <img src="image/of1.webp">
+        <h3>Office Chair</h3>
+        <p class="price">₹8,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹9,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=109">View Details</a>
+    </div>
+
+
+
+
+<div class="product">
+        <img src="image/s1.jpg">
+        <h3>comfort Sofa</h3>
+        <p class="price">₹9,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹10,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=110">View Details</a>
+</div>
+
+
+
+
+<div class="product">
+        <img src="image/war1.jpg">
+        <h3>premium Wardrobes</h3>
+        <p class="price">₹15,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹17,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=111">View Details</a>
+</div>
+
+
+<div class="product">
+        <img src="image/bed1.jpg">
+        <h3>comfort Bed</h3>
+        <p class="price">₹18,999</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹20,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=112">View Details</a>
+</div>
+
+<div class="product">
+        <img src="image/table3.jpg">
+        <h3>comfort table</h3>
+        <p class="price">₹9,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹10,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=113">View Details</a>
+</div>
+
+<div class="product">
+        <img src="image/chair3.webp">
+        <h3>Modern Stylish chair</h3>
+        <p class="price">₹2,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹3,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=114">View Details</a>
+</div>
+
+
+    <div class="product">
+        <img src="image/war2.jpg">
+        <h3>comfort  stylish wardrobe</h3>
+        <p class="price">₹10,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹11,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=115">View Details</a>
+</div>
+
+<div class="product">
+        <img src="image/bed2.jpg">
+        <h3>comfort bed</h3>
+        <p class="price">₹22,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹23,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=116">View Details</a>
+</div>
+
+<div class="product">
+        <img src="image/chair4.webp">
+        <h3>stylish steel chair</h3>
+        <p class="price">₹3,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹4,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=117">View Details</a>
+</div>
+
+
+<div class="product">
+        <img src="image/table4.jpg">
+        <h3>wooden table</h3>
+        <p class="price">₹5,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹6,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=118">View Details</a>
+</div>
+
+<div class="product">
+        <img src="image/bed3.png">
+        <h3>steel bed</h3>
+        <p class="price">₹18,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹19,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=119">View Details</a>
+</div>
+
+
+<div class="product">
+        <img src="image/war3.jpg">
+        <h3>stylish wardrobe</h3>
+        <p class="price">₹16,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹17,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=120">View Details</a>
+</div>
+
+<div class="product">
+        <img src="image/chair5.jpg">
+        <h3>comfort chair</h3>
+        <p class="price">₹4,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹5,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=121">View Details</a>
+</div>
+
+
+<div class="product">
+        <img src="image/war5.webp">
+        <h3>modern wardrobe</h3>
+        <p class="price">₹14,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹15,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=122">View Details</a>
+</div>
+
+
+<div class="product">
+        <img src="image/bed4.jpg">
+        <h3>comfort bed</h3>
+        <p class="price">₹17,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹18,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=123">View Details</a>
+</div>
+<div class="product">
+        <img src="image/war4.jpg">
+        <h3> steel wardrobe</h3>
+        <p class="price">₹15,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹16,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=124">View Details</a>
+</div>
+
+<div class="product">
+        <img src="image/table5.jpg">
+        <h3>comfort table</h3>
+        <p class="price">₹3,499</p><br><div class="rating">
+      ⭐⭐⭐⭐☆ <span>(4.4 | 130 reviews)</span>
+    </div>
+
+    <p class="price">
+      <span class="old">₹4,499</span>
+      <span class="off">20% OFF</span>
+    </p><br><br>
+         <a href="pro.html?id=125">View Details</a>
+</div>
+
+
+
+
+
+
+</section>
+
+<!-- WHY WOSTEL -->
+<section class="why">
+    <div>🚚 Free Delivery</div>
+    <div>💰 Affordable Prices</div>
+    <div>🛠️ Strong & Durable</div>
+    <div>🇮🇳 Made for India</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 WOSTEL Furniture | Furniture for Every Indian Home</p>
+</footer>
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

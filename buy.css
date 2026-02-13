@@ -1,0 +1,149 @@
+
+/* ===== General Body ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("image/buy1.jpg") center/cover;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Page Title */
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #faf3ee;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Buy Now Container */
+.buy-container {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  gap: 30px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+}
+
+/* Product Image */
+.product-image img {
+  width: 400px;
+  border-radius: 12px;
+}
+
+/* Product Details Section */
+.product-details {
+  flex: 1;
+}
+
+.product-details h2 {
+  margin-top: 0;
+  color: #2b1d14;
+  font-size: 24px;
+}
+
+.product-details h3 {
+  margin: 10px 0;
+  color: #444;
+  font-size: 20px;
+}
+
+.product-details p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 16px;
+}
+
+/* Quantity Box */
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.qty-box button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: #2b1d14;
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Payment Info Display */
+#payment-info {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #1a73e8; /* blue like Flipkart */
+  font-weight: bold;
+}
+
+/* Input Fields */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* Radio Buttons */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+/* Buttons */
+.buy-btn {
+  background: #2b1d14;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.buy-btn:hover {
+  background: #1a0f0a;
+}
+
+.remove-btn {
+  background: #b30000;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.remove-btn:hover {
+  background: #8a0000;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+  .buy-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-image img {
+    width: 100%;
+    max-width: 400px;
+  }
+}

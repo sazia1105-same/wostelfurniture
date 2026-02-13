@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Wostel</title>
+  <link rel="stylesheet" href="login.css">
+  <link rel="icon" type="image/png" href="image/logo8.jpg">
+</head>
+<body class="login-bg">
+
+<div class="login-box">
+  <h2>Welcome Back</h2><br>
+  <p>Login to continue shopping</p>
+  <br>
+
+  <form onsubmit="loginUser(event)">
+  
+    <input type="email" placeholder="Email Address" required>
+    <input type="password" placeholder="Password" required>
+
+    <div class="forgot">
+      <a href="forgotps.html">Forgot Password?</a>
+    </div>
+
+    <button type="submit">Login</button>
+  </form>
+  <br>
+
+  <p class="register">
+    New user? <a href="register.html">Create Account</a>
+  </p>
+<br>
+  <a href="index.html" class="back-home">← Back to Home</a>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

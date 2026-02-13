@@ -1,0 +1,150 @@
+/* === General Styles === */
+body{
+  font-family: Arial, sans-serif;
+background: linear-gradient(rgba(86, 72, 117, 0.6), rgba(0,0,0,.6)),
+    url("image/cartt1.jpg") center/cover;
+
+
+  margin: 0;
+  padding: 20px;
+}
+
+/* Page title */
+.title{
+  text-align: center;
+  margin-bottom: 30px;
+  
+  
+}
+
+/* Cart container */
+.cart-container{
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Each product card in cart */
+.cart-item{
+  background: #fff;
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(238, 236, 236, 0.1);
+}
+
+.cart-item img{
+  width: 300px;
+  border-radius: 20px;
+}
+
+/* Product info section */
+.cart-info{
+  flex: 1;
+}
+
+.desc{
+  color: #7a7575;
+  font-size: 14px;
+}
+
+/* Quantity control */
+.qty-box{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.qty-box button{
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: #2b1d14;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Item total text */
+.item-total{
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* Buttons */
+.remove-btn{
+  background: #b30000;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  height: 40px;
+  align-self: center;
+}
+
+.add-cart-btn{
+  background: #c8a951;
+  color: #2b1d14;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.add-cart-btn:hover{
+  background: #b39c6a;
+}
+
+.buy-now-btn{
+  background: #230180;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.buy-now-btn:hover{
+  background: #e55b50;
+}
+
+/* Summary box at bottom */
+.summary-box{
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Buy Now page button */
+.buy-btn{
+  background: #2b1d14;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Empty cart or buy now text */
+.empty{
+  text-align: center;
+  font-size: 18px;
+  color: #636363;
+}

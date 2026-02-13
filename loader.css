@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  }
+
+/* Main body */
+body {
+    position: relative;
+    height: 100vh;
+    background-image: url("image/back.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Blur background layer */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("image/back.png");
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px);      /* change blur level */
+    transform: scale(1.1);  /* prevents edge gaps */
+    z-index: -1;
+}
+
+
+.loader-container {
+text-align: center;
+}
+
+.logo {
+width: 800px;
+animation: zoom 2s infinite;
+}
+
+.loading-text {
+margin-top: 15px;
+font-size: 18px;
+color: #555;
+}
+
+/* Logo animation */
+@keyframes zoom {
+0% { transform: scale(1); }
+50% { transform: scale(1.1); }
+100% { transform: scale(1); }
+}
